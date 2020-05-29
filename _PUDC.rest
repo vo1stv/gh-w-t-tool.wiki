@@ -1,3 +1,6 @@
 Pandoc Universal Document Converter
 ===================================
 
+Useful resources:
+
+* `Official Website <https://pandoc.org/>`__
