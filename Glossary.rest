@@ -1,0 +1,6 @@
+Glossary
+========
+
+The glossary defines terms and acronyms that may not be immediately recognized by visitors to the site:
+
+* [[PUDC|_PUDC]]
