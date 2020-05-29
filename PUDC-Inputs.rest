@@ -41,4 +41,4 @@ The following is a list of markup languages that are currently accepted out of t
 
 .. code-block:: bash
 
-    pandoc --list-input-formats
+    pandoc --list-input-formats | pandoc -t rst --filter=linestolist.py --include-before-body=PUDC_Inputs_before.rest --include-after-body=PUDC_Inputs_after.rest -M title:"Input formats"
