@@ -4,3 +4,4 @@ Pandoc Universal Document Converter
 Useful resources:
 
 * `Official Website <https://pandoc.org/>`__
+* `Abstract Syntax Tree (Native format) <https://hackage.haskell.org/package/pandoc-types-1.20/docs/Text-Pandoc-Definition.html>`__
