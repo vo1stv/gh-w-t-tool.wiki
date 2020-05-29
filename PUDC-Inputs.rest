@@ -1,0 +1,40 @@
+Input formats
+=============
+
+The following is a list of markup languages that are currently accepted as input to the `Pandoc universal document converter <https://pandoc.org/>`__:
+
+* commonmark
+* creole
+* csv
+* docbook
+* docx
+* dokuwiki
+* epub
+* fb2
+* gfm
+* haddock
+* html
+* ipynb
+* jats
+* jira
+* json
+* latex
+* man
+* markdown
+* markdown_github
+* markdown_mmd
+* markdown_phpextra
+* markdown_strict
+* mediawiki
+* muse
+* native
+* odt
+* opml
+* org
+* rst
+* t2t
+* textile
+* tikiwiki
+* twiki
+* vimwiki
+
