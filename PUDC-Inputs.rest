@@ -1,7 +1,7 @@
 Input formats
 =============
 
-The following is a list of markup languages that are currently accepted as input to the `Pandoc universal document converter <https://pandoc.org/>`__:
+The following is a list of markup languages that are currently accepted as input to the [[Pandoc universal document converter|_PUDC]]:
 
 * commonmark
 * creole
