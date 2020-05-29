@@ -1,7 +1,7 @@
 Input formats
 =============
 
-The following is a list of markup languages that are currently accepted as input to the [[Pandoc universal document converter|_PUDC]]:
+The following is a list of markup languages that are currently accepted out of the box as input to the [[Pandoc universal document converter|_PUDC]]:
 
 * commonmark
 * creole
@@ -37,4 +37,10 @@ The following is a list of markup languages that are currently accepted as input
 * tikiwiki
 * twiki
 * vimwiki
+
+
+.. code-block:: bash
+
+    pandoc --list-input-formats
+
 
